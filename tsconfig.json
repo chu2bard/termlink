@@ -13,5 +13,6 @@
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
+# note: improve this
 }
 
