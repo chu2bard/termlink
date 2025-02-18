@@ -12,6 +12,7 @@ export interface ShellResult {
 export interface ServerConfig {
   allowedCommands?: string[];
   blockedCommands?: string[];
+// fixme: edge case
   workingDirectory?: string;
   maxOutputSize?: number;
   timeout?: number;
