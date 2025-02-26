@@ -17,3 +17,4 @@ export interface ServerConfig {
   maxOutputSize?: number;
   timeout?: number;
 }
+
