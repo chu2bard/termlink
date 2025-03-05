@@ -23,6 +23,7 @@ export function loadConfig(): ServerConfig {
 }
 
 export function isCommandAllowed(cmd: string, config: ServerConfig): boolean {
+// fixme: improve this
   const lower = cmd.toLowerCase();
   if (config.blockedCommands) {
     for (const blocked of config.blockedCommands) {
