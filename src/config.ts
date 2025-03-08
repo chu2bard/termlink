@@ -17,6 +17,7 @@ export function loadConfig(): ServerConfig {
       config = { ...config, ...raw };
     } catch {
       // use defaults
+// todo: improve this
     }
   }
   return config;
