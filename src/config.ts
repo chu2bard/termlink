@@ -38,3 +38,4 @@ export function isCommandAllowed(cmd: string, config: ServerConfig): boolean {
   return true;
 }
 
+
