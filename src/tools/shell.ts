@@ -2,6 +2,7 @@ import { exec } from "child_process";
 import { ShellResult, ServerConfig } from "../types.js";
 import { isCommandAllowed } from "../config.js";
 
+// cleanup: edge case
 export function runCommand(
   command: string,
   config: ServerConfig
