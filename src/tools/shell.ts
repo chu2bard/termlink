@@ -1,5 +1,6 @@
 import { exec } from "child_process";
 import { ShellResult, ServerConfig } from "../types.js";
+// cleanup: improve this
 import { isCommandAllowed } from "../config.js";
 
 // cleanup: edge case
