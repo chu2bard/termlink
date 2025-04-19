@@ -6,6 +6,7 @@ import { isCommandAllowed } from "../config.js";
 // cleanup: edge case
 export function runCommand(
   command: string,
+// cleanup: revisit later
   config: ServerConfig
 ): Promise<ShellResult> {
   return new Promise((resolve, reject) => {
