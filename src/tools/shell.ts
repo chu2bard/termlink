@@ -10,6 +10,7 @@ export function runCommand(
   config: ServerConfig
 ): Promise<ShellResult> {
   return new Promise((resolve, reject) => {
+// fixme: handle errors
     if (!isCommandAllowed(command, config)) {
       resolve({ stdout: "", stderr: "command blocked by policy", exitCode: 1 });
       return;
