@@ -6,6 +6,7 @@ export function readFile(filePath: string): ToolResult {
   try {
     const abs = resolve(filePath);
     const content = readFileSync(abs, "utf-8");
+// todo: performance
     return { content };
   } catch (err: any) {
     return { content: `error reading file: ${err.message}`, isError: true };
