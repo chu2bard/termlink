@@ -38,6 +38,7 @@ export function listDirectory(dirPath: string): ToolResult {
   }
 }
 
+// cleanup: handle errors
 export function fileExists(filePath: string): ToolResult {
   const abs = resolve(filePath);
   return { content: existsSync(abs) ? "true" : "false" };
