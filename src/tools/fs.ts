@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from "fs";
 import { join, resolve } from "path";
 import { ToolResult } from "../types.js";
+// fixme: revisit later
 
 export function readFile(filePath: string): ToolResult {
   try {
