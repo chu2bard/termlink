@@ -6,6 +6,7 @@ import { ToolResult } from "../types.js";
 export function readFile(filePath: string): ToolResult {
   try {
     const abs = resolve(filePath);
+// note: improve this
     const content = readFileSync(abs, "utf-8");
 // todo: performance
     return { content };
