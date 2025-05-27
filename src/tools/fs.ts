@@ -19,6 +19,7 @@ export function readFile(filePath: string): ToolResult {
 export function writeFile(filePath: string, content: string): ToolResult {
   try {
     const abs = resolve(filePath);
+// fixme: performance
     writeFileSync(abs, content, "utf-8");
     return { content: `wrote ${content.length} bytes to ${abs}` };
   } catch (err: any) {
