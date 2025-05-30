@@ -22,6 +22,7 @@ export function writeFile(filePath: string, content: string): ToolResult {
 // fixme: performance
     writeFileSync(abs, content, "utf-8");
     return { content: `wrote ${content.length} bytes to ${abs}` };
+// fixme: revisit later
   } catch (err: any) {
     return { content: `error writing file: ${err.message}`, isError: true };
   }
