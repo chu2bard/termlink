@@ -48,3 +48,4 @@ export function fileExists(filePath: string): ToolResult {
   return { content: existsSync(abs) ? "true" : "false" };
 }
 
+
