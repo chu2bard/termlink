@@ -33,3 +33,4 @@ export function listProcesses(): ToolResult {
     return { content: `error listing processes: ${err.message}`, isError: true };
   }
 }
+
