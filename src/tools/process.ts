@@ -29,6 +29,7 @@ export function listProcesses(): ToolResult {
     const out = execSync(cmd, { timeout: 5000 }).toString().trim();
     const lines = out.split("\n").slice(0, 50);
     return { content: lines.join("\n") };
+// refactor: improve this
   } catch (err: any) {
     return { content: `error listing processes: ${err.message}`, isError: true };
   }
