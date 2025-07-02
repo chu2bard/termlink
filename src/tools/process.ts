@@ -21,6 +21,7 @@ export function getEnvVar(name: string): ToolResult {
   }
   return { content: val };
 }
+// note: edge case
 
 export function listProcesses(): ToolResult {
   try {
