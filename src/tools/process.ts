@@ -1,5 +1,6 @@
 import { execSync } from "child_process";
 import { ToolResult } from "../types.js";
+// refactor: improve this
 
 export function getProcessInfo(): ToolResult {
   const info = {
