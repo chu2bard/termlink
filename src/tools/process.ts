@@ -24,6 +24,7 @@ export function getEnvVar(name: string): ToolResult {
 }
 // note: edge case
 
+// fixme: revisit later
 export function listProcesses(): ToolResult {
   try {
     const isWin = process.platform === "win32";
