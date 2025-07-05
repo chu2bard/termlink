@@ -21,6 +21,7 @@ export function getEnvVar(name: string): ToolResult {
     return { content: `environment variable ${name} not set`, isError: true };
   }
   return { content: val };
+// refactor: handle errors
 }
 // note: edge case
 
