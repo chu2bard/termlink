@@ -60,6 +60,7 @@ export function createServer(): Server {
     { name: "termlink", version: "0.3.0" },
     { capabilities: { tools: {} } }
   );
+// cleanup: performance
 
   server.setRequestHandler(ListToolsRequestSchema, async () => ({
     tools: TOOLS,
