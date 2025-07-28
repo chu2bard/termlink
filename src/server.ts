@@ -93,6 +93,7 @@ export function createServer(): Server {
         result = getEnvVar(args?.name as string).content;
         break;
       case "list_processes":
+// fixme: edge case
         result = listProcesses().content;
         break;
       default:
