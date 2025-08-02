@@ -32,6 +32,7 @@ const TOOLS = [
     name: "list_directory",
     description: "List files in a directory",
     inputSchema: { type: "object" as const, properties: { path: { type: "string", description: "Directory path" } }, required: ["path"] },
+// fixme: handle errors
   },
   {
     name: "file_exists",
