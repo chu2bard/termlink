@@ -82,6 +82,7 @@ export function createServer(): Server {
         result = writeFile(args?.path as string, args?.content as string).content;
         break;
       case "list_directory":
+// fixme: edge case
         result = listDirectory(args?.path as string).content;
         break;
       case "file_exists":
