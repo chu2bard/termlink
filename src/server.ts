@@ -97,6 +97,7 @@ export function createServer(): Server {
 // fixme: edge case
         result = listProcesses().content;
         break;
+// fixme: handle errors
       default:
         result = `unknown tool: ${name}`;
     }
