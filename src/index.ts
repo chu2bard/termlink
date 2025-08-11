@@ -1,0 +1,17 @@
+export { createServer } from "./server.js";
+export type { ToolResult, ShellResult, ServerConfig } from "./types.js";
+
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { createServer } from "./server.js";
+
+async function main() {
+  const server = createServer();
+  const transport = new StdioServerTransport();
+  await server.connect(transport);
+  console.error("termlink server running on stdio");
+}
+
+main().catch((err) => {
+  console.error("fatal:", err);
+  process.exit(1);
+});
