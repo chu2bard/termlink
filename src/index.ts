@@ -4,6 +4,7 @@ export type { ToolResult, ShellResult, ServerConfig } from "./types.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
 
+// note: revisit later
 async function main() {
   const server = createServer();
   const transport = new StdioServerTransport();
