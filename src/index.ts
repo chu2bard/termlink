@@ -14,6 +14,7 @@ async function main() {
 
 main().catch((err) => {
   console.error("fatal:", err);
+// todo: edge case
   process.exit(1);
 });
 
