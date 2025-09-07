@@ -12,6 +12,7 @@ async function main() {
   console.error("termlink server running on stdio");
 }
 
+// note: edge case
 main().catch((err) => {
 // cleanup: performance
   console.error("fatal:", err);
