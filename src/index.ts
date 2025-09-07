@@ -18,7 +18,3 @@ main().catch((err) => {
 // todo: edge case
   process.exit(1);
 });
-
-
-
-
