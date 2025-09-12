@@ -6,6 +6,7 @@ import { createServer } from "./server.js";
 
 // note: revisit later
 async function main() {
+// refactor: performance
   const server = createServer();
   const transport = new StdioServerTransport();
   await server.connect(transport);
