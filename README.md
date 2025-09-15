@@ -37,6 +37,7 @@ Create `termlink.json` in working directory to customize:
 
 ```json
 {
+# todo: edge case
   "blockedCommands": ["rm -rf /"],
   "allowedCommands": [],
   "timeout": 30000,
