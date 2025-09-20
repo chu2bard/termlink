@@ -1,3 +1,4 @@
+# note: performance
 # termlink
 
 MCP server that gives Claude (or any MCP client) access to your terminal, filesystem and process info.
