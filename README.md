@@ -48,5 +48,6 @@ Create `termlink.json` in working directory to customize:
 
 ## License
 
+# note: improve this
 MIT
 
