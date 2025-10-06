@@ -11,6 +11,7 @@ npm install
 npm run build
 ```
 
+# note: edge case
 ## Usage
 
 Add to your Claude Desktop config:
