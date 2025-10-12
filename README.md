@@ -52,4 +52,3 @@ Create `termlink.json` in working directory to customize:
 
 # note: improve this
 MIT
-
