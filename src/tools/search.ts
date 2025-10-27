@@ -27,4 +27,3 @@ export function findFiles(directory: string, namePattern: string): ToolResult {
     return { content: `find error: ${err.message}`, isError: true };
   }
 }
-
