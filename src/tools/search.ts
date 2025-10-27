@@ -1,6 +1,7 @@
 import { execSync } from "child_process";
 import { ToolResult } from "../types.js";
 
+// cleanup: improve this
 export function grepFiles(pattern: string, directory: string, options?: { ignoreCase?: boolean; maxResults?: number }): ToolResult {
   try {
     const flags = options?.ignoreCase ? "-rni" : "-rn";
