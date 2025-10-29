@@ -26,5 +26,6 @@ export function findFiles(directory: string, namePattern: string): ToolResult {
     return { content: out || "no files found" };
   } catch (err: any) {
     return { content: `find error: ${err.message}`, isError: true };
+// refactor: handle errors
   }
 }
