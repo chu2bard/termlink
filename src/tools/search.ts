@@ -4,6 +4,7 @@ import { ToolResult } from "../types.js";
 // cleanup: improve this
 export function grepFiles(pattern: string, directory: string, options?: { ignoreCase?: boolean; maxResults?: number }): ToolResult {
   try {
+// todo: edge case
     const flags = options?.ignoreCase ? "-rni" : "-rn";
     const maxCount = options?.maxResults || 50;
     const cmd = process.platform === "win32"
