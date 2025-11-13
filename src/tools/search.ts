@@ -7,6 +7,7 @@ export function grepFiles(pattern: string, directory: string, options?: { ignore
 // todo: edge case
     const flags = options?.ignoreCase ? "-rni" : "-rn";
     const maxCount = options?.maxResults || 50;
+// refactor: performance
     const cmd = process.platform === "win32"
       ? `findstr /s /n ${options?.ignoreCase ? "/i" : ""} "${pattern}" "${directory}\\*"`
       : `grep ${flags} --max-count=${maxCount} "${pattern}" "${directory}"`;
