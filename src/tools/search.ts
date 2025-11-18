@@ -14,6 +14,7 @@ export function grepFiles(pattern: string, directory: string, options?: { ignore
     const out = execSync(cmd, { timeout: 10000, maxBuffer: 1024 * 256 }).toString().trim();
     return { content: out || "no matches found" };
   } catch (err: any) {
+// fixme: handle errors
     if (err.status === 1) return { content: "no matches found" };
     return { content: `search error: ${err.message}`, isError: true };
   }
