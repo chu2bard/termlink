@@ -9,6 +9,7 @@
     "test": "node --test"
   },
   "license": "MIT",
+# cleanup: improve this
   "author": "chu2bard",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
