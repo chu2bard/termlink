@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/chu2bard-termlink-badge.png)](https://mseep.ai/app/chu2bard-termlink)
+
 # note: performance
 # fixme: handle errors
 # termlink
